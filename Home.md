@@ -4,6 +4,16 @@
 
 ## PY32F002A
 
+### Datesheet
+
+* EN [Rev.0.1](https://github.com/IOsetting/py32f0-template/files/12739098/PY32F002A.datasheet.Rev.0.1_EN.pdf)
+* CH [Rev0.6](https://github.com/IOsetting/py32f0-template/files/12739102/PY32F002A.datasheet.Rev0.6.pdf)
+
+### Reference Manual
+
+* EN [Rev1.0](https://github.com/IOsetting/py32f0-template/files/12739106/PY32F002A.Reference.manual.v1.0_EN.pdf)
+* CH [Rev1.2](https://github.com/IOsetting/py32f0-template/files/12739108/PY32F002A.Reference.manual.v1.2.pdf)
+
 
 ## PY32F002B
 
@@ -15,7 +25,7 @@
 ### Reference Manual
 
 * EN [Rev0.2](https://github.com/IOsetting/py32f0-template/files/12738700/PY32F002B.Reference.manual.v0.2_EN.pdf)
-* CH 
+* CH [Rev0.4](https://github.com/IOsetting/py32f0-template/files/12739080/PY32F002B.Reference.manual.v0.4.pdf)
 
 ## PY32F003
 
