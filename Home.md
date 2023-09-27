@@ -24,7 +24,7 @@
   * CH [Rev.1.2](https://github.com/IOsetting/py32f0-template/files/12739146/PY32F003.Reference.manual.v1.2.pdf)
 * PY32F030
   * EN
-  * CH [Rev.1.2.pdf](https://github.com/IOsetting/py32f0-template/files/12739166/PY32F030.Reference.manual.v1.2.pdf)
+  * CH [Rev.1.2](https://github.com/IOsetting/py32f0-template/files/12739166/PY32F030.Reference.manual.v1.2.pdf)
 
 # PY32F002B
 
