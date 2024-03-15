@@ -31,12 +31,14 @@
 ### Datesheet
 
 * EN [Rev.0.3](https://github.com/IOsetting/py32f0-template/files/12738684/PY32F002B.datasheet.EN_V0.3.pdf)
-* CH [Rev.0.8](https://github.com/IOsetting/py32f0-template/files/12738696/PY32F002B.datasheet.V0.8.pdf)
+* CH [Rev.0.8](https://github.com/IOsetting/py32f0-template/files/12738696/PY32F002B.datasheet.V0.8.pdf) | [Rev.0.9](https://github.com/IOsetting/py32f0-template/files/14616597/PY32F002B.datasheet.V0.9.pdf)
+
 
 ### Reference Manual
 
 * EN [Rev.0.2](https://github.com/IOsetting/py32f0-template/files/12738700/PY32F002B.Reference.manual.v0.2_EN.pdf)
-* CH [Rev.0.4](https://github.com/IOsetting/py32f0-template/files/12739080/PY32F002B.Reference.manual.v0.4.pdf)
+* CH [Rev.0.4](https://github.com/IOsetting/py32f0-template/files/12739080/PY32F002B.Reference.manual.v0.4.pdf) | [Rev.0.5](https://github.com/IOsetting/py32f0-template/files/14616602/PY32F002B.Reference.manual.v0.5.pdf)
+
 
 # PY32F04x/07x
 
